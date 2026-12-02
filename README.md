@@ -2,11 +2,12 @@
 
 ### 🔭 I’m currently working on ...
 
-**[Client Learning Protocol](https://clientlearningprotocol.io/)**. My notes for everything I have learned about, turned into a study spot.
+- **[Client Learning Protocol](https://clientlearningprotocol.io/)** -> My notes for everything I have learned about, turned into a study spot.
 
 ### 🌱 I’m currently learning ...
 
-C++ & Systems Programming
+- C++
+- Systems Programming
 <!--
 ---
 
